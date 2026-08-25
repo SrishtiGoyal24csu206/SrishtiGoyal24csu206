@@ -80,6 +80,9 @@ Web-based system for managing patients, appointments, inventory, billing and rep
 <a href="https://www.linkedin.com/in/srishti-goyal-364080326/">
 <img src="https://img.shields.io/badge/LinkedIn-Srishti%20Goyal-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
+<a href="https://leetcode.com/u/srishti_goyal2/">
+<img src="https://img.shields.io/badge/LeetCode-Srishti_Goyal-FFA116?style=for-the-badge&logo=leetcode&logoColor=black">
+</a>
 
 <a href="https://github.com/SrishtiGoyal24csu206">
 <img src="https://img.shields.io/badge/GitHub-SrishtiGoyal24csu206-181717?style=for-the-badge&logo=github&logoColor=white">
